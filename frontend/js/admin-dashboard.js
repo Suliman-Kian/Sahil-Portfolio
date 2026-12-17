@@ -197,14 +197,14 @@ async function markAsRead(id) {
     try {
 
         const response = await fetch(
-            //https://sahil-portfolio-backend-0eu5.onrender.com/api/admin/dashboard/messages/${id}/read,
-            {
-                method: "PATCH",
-                headers: {
-                    Authorization: `Bearer ${token}`
-                }
-            }
-        );
+    `https://sahil-portfolio-backend-0eu5.onrender.com/api/admin/dashboard/messages/${id}/read`,
+    {
+        method: "PATCH",
+        headers: {
+            Authorization: `Bearer ${token}`
+        }
+    }
+);
 
         if (handleUnauthorized(response)) return;
 
@@ -245,7 +245,7 @@ async function deleteMessage(id) {
     try {
 
         const response = await fetch(
-            `http://https://sahil-portfolio-backend-0eu5.onrender.com/api/admin/dashboard/messages/${id}`,
+            `https://sahil-portfolio-backend-0eu5.onrender.com/api/admin/dashboard/messages/${id}`,
             {
                 method: "DELETE",
                 headers: {

@@ -18,7 +18,7 @@ adminLoginForm.addEventListener("submit", async (event) => {
 
     try {
         const response = await fetch(
-            "//https://sahil-portfolio-backend-0eu5.onrender.com/api/admin/login",
+            "https://sahil-portfolio-backend-0eu5.onrender.com/api/admin/login",
             {
                 method: "POST",
 
