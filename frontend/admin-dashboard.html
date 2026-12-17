@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard | Sahil Portfolio</title>
+
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+    <main class="dashboard-container">
+
+        <header class="dashboard-header">
+            <div>
+                <h1>Sahil Portfolio</h1>
+                <p>Admin Dashboard</p>
+            </div>
+
+            <button id="logoutButton">Logout</button>
+        </header>
+
+        <section class="welcome-section">
+            <h2>Welcome, <span id="adminName">Admin</span>!</h2>
+            <p>Manage your portfolio contact messages here.</p>
+        </section>
+
+        <section class="stats-container">
+
+            <div class="stat-card">
+                <h3>Total Messages</h3>
+                <p id="totalMessages">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Unread Messages</h3>
+                <p id="unreadMessages">0</p>
+            </div>
+
+        </section>
+
+        <section class="messages-section">
+
+            <h2>Contact Messages</h2>
+
+            <div id="messagesContainer">
+                Loading messages...
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/admin-dashboard.js"></script>
+
+</body>
+</html>

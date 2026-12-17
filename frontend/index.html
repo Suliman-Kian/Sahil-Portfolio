@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Sahil - Full Stack Developer Portfolio">
+    <meta name="author" content="Sahil">
+
+    <title>Sahil | Full Stack Developer</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <!-- Background -->
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                SAHIL<span>.</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="admin-login.html">Admin Login</a></li>
+            </ul>
+
+            <a href="contact.html" class="nav-button">Let's Talk</a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+                <i data-lucide="menu"></i>
+            </button>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero container">
+
+            <div class="hero-content">
+
+                <p class="welcome-text">
+                    <span class="status-dot"></span>
+                    WELCOME TO MY PORTFOLIO
+                </p>
+
+                <h1>
+                    Hi, I'm <span class="gradient-text">Sahil</span>
+                </h1>
+
+                <h2>
+                    I'm a <span id="typing-text"></span>
+                </h2>
+
+                <p class="hero-description">
+                    I build modern, responsive and user-friendly
+                    websites and applications. I enjoy transforming
+                    ideas into real digital experiences.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="projects.html" class="btn btn-primary">
+                        Explore My Work
+                        <i data-lucide="arrow-up-right"></i>
+                    </a>
+
+                    <a href="contact.html" class="btn btn-outline">
+                        Contact Me
+                    </a>
+                </div>
+
+                <div class="social-links">
+                    <a href="#" aria-label="GitHub">
+                        <i data-lucide="github"></i>
+                    </a>
+
+                    <a href="#" aria-label="LinkedIn">
+                        <i data-lucide="linkedin"></i>
+                    </a>
+
+                    <a href="#" aria-label="Facebook">
+                        <i data-lucide="facebook"></i>
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- Profile Image -->
+            <div class="hero-image-wrapper">
+
+                <div class="profile-ring"></div>
+
+                <div class="profile-card">
+
+                    <img
+                        src="images/profile.jpg"
+                        alt="Sahil - Full Stack Developer"
+                        class="profile-image"
+                    >
+
+                </div>
+
+                <div class="floating-card card-top">
+                    <i data-lucide="code-2"></i>
+                    <span>Developer</span>
+                </div>
+
+                <div class="floating-card card-bottom">
+                    <i data-lucide="rocket"></i>
+                    <span>Creative Thinker</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Services -->
+        <section class="services container">
+
+            <div class="section-heading">
+                <span class="section-label">WHAT I DO</span>
+                <h2>My <span class="gradient-text">Services</span></h2>
+            </div>
+
+            <div class="services-grid">
+
+                <div class="service-card">
+                    <i data-lucide="monitor"></i>
+                    <h3>Frontend Development</h3>
+                    <p>Modern, responsive and attractive user interfaces.</p>
+                </div>
+
+                <div class="service-card">
+                    <i data-lucide="server"></i>
+                    <h3>Backend Development</h3>
+                    <p>Reliable server-side applications and APIs.</p>
+                </div>
+
+                <div class="service-card">
+                    <i data-lucide="database"></i>
+                    <h3>Database Development</h3>
+                    <p>Organized and efficient database solutions.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Call to Action -->
+        <section class="cta container">
+
+            <h2>Have a project in mind?</h2>
+
+            <p>Let's work together and build something amazing.</p>
+
+            <a href="contact.html" class="btn btn-primary">
+                Let's Connect
+                <i data-lucide="arrow-right"></i>
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© <span id="year"></span> Sahil. All Rights Reserved.</p>
+        <p>Designed & Developed with ❤️ by Sahil</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+</html>

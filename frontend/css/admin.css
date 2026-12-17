@@ -1,0 +1,509 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b, #312e81);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 430px;
+}
+
+.login-box {
+    background: #ffffff;
+    padding: 40px 35px;
+    border-radius: 18px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+    animation: fadeIn 0.7s ease;
+}
+
+.login-box h1 {
+    color: #0f172a;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.login-box > p {
+    color: #64748b;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    color: #334155;
+    font-weight: bold;
+    margin-bottom: 9px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-group input:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+}
+
+#loginButton {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#loginButton:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(79, 70, 229, 0.3);
+}
+
+#loginMessage {
+    margin-top: 18px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.back-link {
+    display: block;
+    text-align: center;
+    margin-top: 25px;
+    color: #4f46e5;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 480px) {
+    .login-box {
+        padding: 30px 22px;
+    }
+
+    .login-box h1 {
+        font-size: 25px;
+    }
+}
+
+/* ==============================
+   ADMIN DASHBOARD
+============================== */
+
+.dashboard-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px;
+}
+
+.dashboard-header {
+    background: #ffffff;
+    padding: 25px 30px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.dashboard-header h1 {
+    color: #0f172a;
+    font-size: 26px;
+}
+
+.dashboard-header p {
+    color: #64748b;
+    margin-top: 5px;
+}
+
+#logoutButton {
+    padding: 12px 22px;
+    background: #ef4444;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#logoutButton:hover {
+    background: #dc2626;
+    transform: translateY(-2px);
+}
+
+.welcome-section {
+    margin: 35px 0 25px;
+    color: white;
+}
+
+.welcome-section h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.welcome-section p {
+    color: #cbd5e1;
+}
+
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+.stat-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+}
+
+.stat-card h3 {
+    color: #64748b;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.stat-card p {
+    color: #4f46e5;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.messages-section {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.messages-section h2 {
+    color: #0f172a;
+    margin-bottom: 25px;
+}
+
+.message-card {
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+.message-card h3 {
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+.message-card p {
+    color: #475569;
+    margin: 8px 0;
+    overflow-wrap: anywhere;
+}
+
+.message-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.read-button,
+.delete-button {
+    padding: 9px 15px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+}
+
+.read-button {
+    background: #16a34a;
+}
+
+.delete-button {
+    background: #ef4444;
+}
+
+@media (max-width: 600px) {
+    .dashboard-container {
+        padding: 15px;
+    }
+
+    .dashboard-header {
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .dashboard-header h1 {
+        font-size: 20px;
+    }
+
+    .stats-container {
+        grid-template-columns: 1fr;
+    }
+
+    .messages-section {
+        padding: 20px;
+    }
+
+    .welcome-section h2 {
+        font-size: 23px;
+    }
+}
+
+/* =================================
+   PROFESSIONAL ADMIN DASHBOARD
+================================= */
+
+body:has(.dashboard-container) {
+    display: block;
+    min-height: 100vh;
+    padding: 30px 20px;
+    background: #0f172a;
+    color: #e2e8f0;
+}
+
+.dashboard-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header */
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 25px 30px;
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 16px;
+    margin-bottom: 30px;
+}
+
+.dashboard-header h1 {
+    color: #38bdf8;
+    font-size: 28px;
+}
+
+.dashboard-header p {
+    color: #94a3b8;
+    margin-top: 6px;
+}
+
+#logoutButton {
+    background: #ef4444;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#logoutButton:hover {
+    background: #dc2626;
+    transform: translateY(-2px);
+}
+
+/* Welcome Section */
+
+.welcome-section {
+    margin-bottom: 30px;
+}
+
+.welcome-section h2 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.welcome-section p {
+    color: #94a3b8;
+}
+
+/* Statistics */
+
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.stat-card {
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 16px;
+    border: 1px solid #334155;
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+}
+
+.stat-card h3 {
+    color: #94a3b8;
+    font-size: 16px;
+}
+
+.stat-card p {
+    color: #38bdf8;
+    font-size: 36px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* Messages Section */
+
+.messages-section {
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 16px;
+    border: 1px solid #334155;
+}
+
+.messages-section > h2 {
+    margin-bottom: 25px;
+    font-size: 24px;
+}
+
+/* Message Cards */
+
+.message-card {
+    background: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 22px;
+    margin-bottom: 18px;
+    overflow-wrap: anywhere;
+    transition: 0.3s;
+}
+
+.message-card:hover {
+    border-color: #38bdf8;
+}
+
+.message-card h3 {
+    color: #38bdf8;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.message-card p {
+    color: #cbd5e1;
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+/* Action Buttons */
+
+.read-button,
+.delete-button {
+    border: none;
+    padding: 10px 16px;
+    margin: 10px 8px 0 0;
+    border-radius: 7px;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.read-button {
+    background: #0284c7;
+}
+
+.read-button:hover {
+    background: #0369a1;
+}
+
+.delete-button {
+    background: #dc2626;
+}
+
+.delete-button:hover {
+    background: #b91c1c;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    body:has(.dashboard-container) {
+        padding: 15px 10px;
+    }
+
+    .dashboard-header {
+        padding: 20px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .dashboard-header h1 {
+        font-size: 23px;
+    }
+
+    .stats-container {
+        grid-template-columns: 1fr;
+    }
+
+    .messages-section {
+        padding: 18px;
+    }
+
+    .stat-card {
+        padding: 22px;
+    }
+}

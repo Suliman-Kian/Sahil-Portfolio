@@ -1,0 +1,242 @@
+
+/* =====================================
+   SAHIL PORTFOLIO - ANIMATIONS
+===================================== */
+
+/* 1. PAGE LOAD ANIMATION */
+
+body {
+    animation: pageLoad 1s ease forwards;
+}
+
+@keyframes pageLoad {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* 2. NAVBAR ANIMATION */
+
+.navbar {
+    animation: slideDown 0.8s ease both;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 3. HERO CONTENT ANIMATION */
+
+.hero-content > * {
+    animation: slideUp 0.8s ease both;
+}
+
+.hero-content > *:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.hero-content > *:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.hero-content > *:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.hero-content > *:nth-child(4) {
+    animation-delay: 0.4s;
+}
+
+.hero-content > *:nth-child(5) {
+    animation-delay: 0.5s;
+}
+
+.hero-content > *:nth-child(6) {
+    animation-delay: 0.6s;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 4. PROFILE GLOW */
+
+.profile-card {
+    transition: box-shadow 0.4s ease;
+}
+
+.profile-card:hover {
+    box-shadow:
+        0 0 25px rgba(99,102,241,0.5),
+        0 0 60px rgba(168,85,247,0.3);
+}
+
+/* 5. FLOATING CARDS */
+
+.floating-card {
+    animation: floatingCards 4s ease-in-out infinite;
+}
+
+.card-bottom {
+    animation-delay: 1s;
+}
+
+@keyframes floatingCards {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+/* 6. BACKGROUND GLOW */
+
+.background-glow {
+    animation: glowPulse 6s ease-in-out infinite alternate;
+}
+
+@keyframes glowPulse {
+    from {
+        opacity: 0.10;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 0.22;
+        transform: scale(1.2);
+    }
+}
+
+/* 7. BUTTON ANIMATION */
+
+.btn {
+    position: relative;
+    overflow: hidden;
+}
+
+.btn::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -120%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,0.2),
+        transparent
+    );
+    transition: 0.6s;
+}
+
+.btn:hover::before {
+    left: 120%;
+}
+
+/* 8. SERVICE CARD ANIMATION */
+
+.service-card {
+    opacity: 0;
+    animation: cardAppear 0.8s ease forwards;
+}
+
+.service-card:nth-child(1) {
+    animation-delay: 0.2s;
+}
+
+.service-card:nth-child(2) {
+    animation-delay: 0.4s;
+}
+
+.service-card:nth-child(3) {
+    animation-delay: 0.6s;
+}
+
+@keyframes cardAppear {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 9. SOCIAL ICON ANIMATION */
+
+.social-links a {
+    transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+    transform: translateY(-6px) rotate(8deg);
+}
+
+/* 10. ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+
+/* ======================================
+   SCROLL REVEAL ANIMATION
+====================================== */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+
+    transition:
+        opacity 0.7s ease,
+        transform 0.7s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Accessibility: Reduce animations */
+@media (prefers-reduced-motion: reduce) {
+
+    .reveal,
+    .reveal.visible {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+}
