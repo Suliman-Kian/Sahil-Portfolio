@@ -1,4 +1,3 @@
-
 // ======================================
 // SAHIL PORTFOLIO - CONTACT FORM
 // ======================================
@@ -33,14 +32,12 @@ document.addEventListener("DOMContentLoaded", () => {
         try {
 
             const response = await fetch(
-                "http://https://sahil-portfolio-backend-0eu5.onrender.com/api/contact",
+                "https://sahil-portfolio-backend-0eu5.onrender.com/api/contact",
                 {
                     method: "POST",
-
                     headers: {
                         "Content-Type": "application/json"
                     },
-
                     body: JSON.stringify(formData)
                 }
             );
@@ -52,7 +49,6 @@ document.addEventListener("DOMContentLoaded", () => {
             }
 
             formStatus.textContent = result.message;
-
             contactForm.reset();
 
         } catch (error) {
