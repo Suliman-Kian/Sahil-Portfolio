@@ -33,7 +33,7 @@ document.addEventListener("DOMContentLoaded", () => {
         try {
 
             const response = await fetch(
-                "http://localhost:5000/api/contact",
+                "http://https://sahil-portfolio-backend-0eu5.onrender.com/api/contact",
                 {
                     method: "POST",
 

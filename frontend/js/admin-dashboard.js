@@ -55,7 +55,7 @@ async function loadMessages() {
     try {
 
         const response = await fetch(
-            "http://localhost:5000/api/admin/dashboard/messages",
+            "http://https://sahil-portfolio-backend-0eu5.onrender.com/api/admin/dashboard/messages",
             {
                 method: "GET",
                 headers: {
@@ -197,7 +197,7 @@ async function markAsRead(id) {
     try {
 
         const response = await fetch(
-            `http://localhost:5000/api/admin/dashboard/messages/${id}/read`,
+            `http://https://sahil-portfolio-backend-0eu5.onrender.com/api/admin/dashboard/messages/${id}/read`,
             {
                 method: "PATCH",
                 headers: {
@@ -245,7 +245,7 @@ async function deleteMessage(id) {
     try {
 
         const response = await fetch(
-            `http://localhost:5000/api/admin/dashboard/messages/${id}`,
+            `http://https://sahil-portfolio-backend-0eu5.onrender.com/api/admin/dashboard/messages/${id}`,
             {
                 method: "DELETE",
                 headers: {
