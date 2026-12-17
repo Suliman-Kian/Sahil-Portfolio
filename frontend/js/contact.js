@@ -33,14 +33,14 @@ document.addEventListener("DOMContentLoaded", () => {
 
             const response = await fetch(
                 "https://sahil-portfolio-backend-0eu5.onrender.com/api/contact",
-                {
-                    method: "POST",
-                    headers: {
-                        "Content-Type": "application/json"
-                    },
-                    body: JSON.stringify(formData)
-                }
-            );
+    {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify(formData)
+    }
+);
 
             const result = await response.json();
 

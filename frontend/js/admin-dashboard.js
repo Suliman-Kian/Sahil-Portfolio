@@ -197,7 +197,7 @@ async function markAsRead(id) {
     try {
 
         const response = await fetch(
-            `http://https://sahil-portfolio-backend-0eu5.onrender.com/api/admin/dashboard/messages/${id}/read`,
+            //https://sahil-portfolio-backend-0eu5.onrender.com/api/admin/dashboard/messages/${id}/read,
             {
                 method: "PATCH",
                 headers: {
