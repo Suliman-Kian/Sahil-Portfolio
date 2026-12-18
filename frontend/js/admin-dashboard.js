@@ -55,7 +55,7 @@ async function loadMessages() {
     try {
 
         const response = await fetch(
-            "http://https://sahil-portfolio-backend-0eu5.onrender.com/api/admin/dashboard/messages",
+             "https://sahil-portfolio-backend-0eu5.onrender.com/api/admin/dashboard/messages",
             {
                 method: "GET",
                 headers: {
